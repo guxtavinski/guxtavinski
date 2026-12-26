@@ -1,4 +1,4 @@
-# Olá! Sou estudante de Engenharia de Software 👋
+# Olá! Sou Gustavo Lima!
 
 Sou estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), interessado em aliar desenvolvimento de software a resolução de problemas.
 Atualmente, estou botando a mão na massa para consolidar meus aprendizados.
