@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá! Sou estudante de Engenharia de Software 👋
 
-<!--
-**guxtavinski/guxtavinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Engenharia de Software na Universidade Católica de Brasília (UCB), interessado em aliar desenvolvimento de software a resolução de problemas.
+Atualmente, estou botando a mão na massa para consolidar meus aprendizados.
 
-Here are some ideas to get you started:
+### Interesses
+- Desenvolvimento de Software
+- Engenharia de Software
+- Análise de Dados
+- Tecnologia e Automação
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Atualmente aprendendo
+- Lógica de Programação
+- Python
+- Git e GitHub
